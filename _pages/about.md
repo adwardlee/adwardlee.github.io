@@ -29,6 +29,9 @@ My research interests lie at the nexus of AI safety and visual understanding. I 
 
 
 # 🔥 News
+- *2026.12*: 🎉 Two of our papers, [MobiWeaver](https://arxiv.org/pdf/2612.24434v1) and [MisKnow-Agent](https://arxiv.org/pdf/2607.20891), have been accepted by AAAI 2027.
+- *2026.12*: 🎉 One of our papers has been accepted by KDD 2027.
+- *2026.12*: 🎉 Three of our papers, including [DRYLAB-Bench](https://arxiv.org/pdf/2610.13116) and [Mandela-Bench](https://arxiv.org/pdf/2609.32763), have been accepted by ICLR 2027.
 - *2026.09*: [SkillSonar](https://arxiv.org/pdf/2609.01487), [SciHazard](https://arxiv.org/pdf/2607.18665), [SCHEMA](https://arxiv.org/pdf/2608.00711) are accepted as Neurips 2026.
 - *2026.09*: [PRCO](https://arxiv.org/pdf/2603.28618) and [SafeSteer](https://arxiv.org/pdf/2606.02530) are accepted as EMNLP 2026 Oral.
 - *2026.08*: 7 MAIN and 1 FIND papers including [PRCO](https://arxiv.org/pdf/2603.28618), [Tabsieve](https://arxiv.org/pdf/2602.11700), [LAGR](https://arxiv.org/pdf/2602.22556), [NarrativeAttack](https://arxiv.org/pdf/2509.26473) are accepted by EMNLP 2026.
